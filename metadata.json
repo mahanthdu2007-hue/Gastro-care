@@ -1,0 +1,6 @@
+{
+  "name": "DBG Gastro Care",
+  "description": "Premium gastroenterology and liver care clinic website for Dr. Deepak Gowda, Mysuru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
